@@ -14,4 +14,5 @@ print("Anlık İrtifa:", irtifa)
 
 # Uçuş modu
 ucus_modu = vehicle.mode.name
+
 print("Uçuş Modu:", ucus_modu)
